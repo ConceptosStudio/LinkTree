@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conceptos — La belleza a tu alcance</title>
+  <link rel="icon" type="image/png" href="Favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas: Noise Gradient / Lava Lamp background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Contenedor principal -->
+  <main class="container" role="main">
+
+    <!-- Logo / Marca — imagen real -->
+    <section class="logo-section" aria-label="Logo de Conceptos">
+      <div class="logo-wrapper">
+        <img
+          src="Logo.png"
+          alt="Conceptos — La belleza a tu alcance"
+          class="logo-img"
+          width="220"
+          height="220"
+        />
+      </div>
+    </section>
+
+    <!-- Tagline -->
+    <section class="tagline-section">
+      <p class="tagline">¡Sígueme en todas mis redes!</p>
+    </section>
+
+    <!-- Botones de redes sociales -->
+    <nav class="links-section" aria-label="Redes sociales">
+
+      <a href="https://www.instagram.com/esteticaconceptos?igsh=MW9maGZzeG90ZnE0eA=="
+         target="_blank" rel="noopener noreferrer"
+         class="link-btn" data-delay="0" aria-label="Seguir en Instagram">
+        <span class="btn-icon" aria-hidden="true">
+          <img src="Instagram_icon.png" alt="" />
+        </span>
+        <span class="btn-content">
+          <span class="btn-title">Instagram</span>
+          <span class="btn-subtitle">Sígueme</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a href="https://www.facebook.com/share/1GyYU6YhKF/"
+         target="_blank" rel="noopener noreferrer"
+         class="link-btn" data-delay="1" aria-label="Seguir en Facebook">
+        <span class="btn-icon" aria-hidden="true">
+          <img src="Facebook_icon.png" alt="" />
+        </span>
+        <span class="btn-content">
+          <span class="btn-title">Facebook</span>
+          <span class="btn-subtitle">Regálame tu like</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a href="https://wa.me/qr/J3D7RJWK2SIAL1"
+         target="_blank" rel="noopener noreferrer"
+         class="link-btn" data-delay="2" aria-label="Contactar por WhatsApp">
+        <span class="btn-icon" aria-hidden="true">
+          <img src="WhatsApp_icon.png" alt="" />
+        </span>
+        <span class="btn-content">
+          <span class="btn-title">WhatsApp</span>
+          <span class="btn-subtitle">Agenda tu cita</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">›</span>
+      </a>
+
+    </nav>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <p class="footer-text">© 2026 — Conceptos</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
